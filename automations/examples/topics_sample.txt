@@ -1,0 +1,4 @@
+# One topic per line. Lines starting with # are ignored.
+3 ways small businesses can save time with AI
+How to write a better prompt in 30 seconds
+Why your local business needs a fast website

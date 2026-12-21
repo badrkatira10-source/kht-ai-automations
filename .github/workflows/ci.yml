@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Smoke-test the automations (offline)
+        run: |
+          python automations/script_generator.py --topic "Test topic" --offline --output-dir output
+          python automations/lead_processor.py automations/examples/leads_sample.csv --output-dir output

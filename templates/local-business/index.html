@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Business Name — Short value proposition</title>
+  <meta name="description" content="One sentence describing your business, your city and what makes you different (max ~155 characters).">
+  <meta property="og:title" content="Your Business Name">
+  <meta property="og:description" content="One sentence describing your business.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" data-config="businessName">Your Business</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="btn btn--small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <p class="eyebrow">Local &amp; trusted · Your City</p>
+        <h1>A clear promise that tells customers why to choose you.</h1>
+        <p class="lead">Two short sentences explaining what you do, who it is for and the result they get. Replace this text with your own.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#contact">Get a free quote</a>
+          <a class="btn btn--ghost" href="#services">See services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="section__intro">What you offer, in plain words.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Service one</h3>
+            <p>Short description of the benefit, not the feature. One or two lines.</p>
+          </article>
+          <article class="card">
+            <h3>Service two</h3>
+            <p>Short description of the benefit, not the feature. One or two lines.</p>
+          </article>
+          <article class="card">
+            <h3>Service three</h3>
+            <p>Short description of the benefit, not the feature. One or two lines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="about">
+      <div class="container about">
+        <div>
+          <h2>About us</h2>
+          <p>Tell your story in a few lines: who you are, how long you have been working and why customers trust you.</p>
+          <ul class="checks">
+            <li>Years of experience</li>
+            <li>Local team, personal service</li>
+            <li>Clear prices, no surprises</li>
+          </ul>
+        </div>
+        <div class="about__stats" aria-label="Key figures">
+          <div><strong>10+</strong><span>Years</span></div>
+          <div><strong>500+</strong><span>Customers</span></div>
+          <div><strong>24h</strong><span>Reply time</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2>What customers say</h2>
+        <p class="section__intro">Replace these placeholders with real reviews from your customers (with their permission).</p>
+        <div class="grid">
+          <figure class="card">
+            <blockquote>“Placeholder: paste a real customer review here.”</blockquote>
+            <figcaption>— Customer name</figcaption>
+          </figure>
+          <figure class="card">
+            <blockquote>“Placeholder: paste a real customer review here.”</blockquote>
+            <figcaption>— Customer name</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact">
+      <div class="container contact">
+        <div>
+          <h2>Contact</h2>
+          <p>Tell us what you need and we will reply as soon as possible.</p>
+          <address>
+            <p><span data-config="address">Street 123, Your City</span></p>
+            <p><a data-config-href="phone" href="#" data-config="phone">+00 000 000 000</a></p>
+            <p><a data-config-href="email" href="#" data-config="email">hello@example.com</a></p>
+          </address>
+        </div>
+
+        <form id="contact-form" class="form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <small class="error" id="name-error" role="alert"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <small class="error" id="email-error" role="alert"></small>
+          </div>
+          <div class="field">
+            <label for="phone">Phone <span class="optional">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <small class="error" id="message-error" role="alert"></small>
+          </div>
+          <!-- Honeypot: real users never see it, bots fill it. -->
+          <div class="hp" aria-hidden="true">
+            <label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="field field--check">
+            <input id="consent" name="consent" type="checkbox" required>
+            <label for="consent">I agree to the processing of my data to answer my request (<a href="#privacy">privacy policy</a>).</label>
+            <small class="error" id="consent-error" role="alert"></small>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> <span data-config="businessName">Your Business</span>. All rights reserved.</p>
+      <p><a href="#" id="privacy">Privacy policy</a> · Add your own legal pages.</p>
+    </div>
+  </footer>
+</body>
+</html>

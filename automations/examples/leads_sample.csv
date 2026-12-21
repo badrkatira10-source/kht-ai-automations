@@ -1,0 +1,9 @@
+name,email,phone,message,source
+maria  lópez,Maria.Lopez@Example.com,612 345 678,"Hola, necesito un presupuesto urgente para una web de mi tienda.",contact form
+JOHN SMITH,john@acme-example.com,+44 7700 900123,Can you send me a quote and price for a booking system?,quote form
+maria lópez,maria.lopez@example.com,612345678,Duplicate submission,contact form
+Temp User,someone@mailinator.com,,hello,newsletter
+Spam Bot,seo@spam-example.com,,"SEO services! click here http://a.example http://b.example",contact form
+Ana Pérez,,0034 600 111 222,Quiero reservar una cita la semana que viene.,phone call
+Sin Contacto,not-an-email,12,hola,newsletter
+Luis García,luis@gmail.com,,Solo curiosidad,newsletter
